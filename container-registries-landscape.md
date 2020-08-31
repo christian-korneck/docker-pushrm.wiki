@@ -1,0 +1,20 @@
+this is a wip list of container registries in the landscape
+
+| name                                                                                                      | supports readme          | docker-pushrm supported   |
+| --------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------- |
+| [Alibaba Cloud Container Registry (ACR)](https://www.alibabacloud.com/zh/product/container-registry)      |                          |                           |
+| [Amazon Elastic Container Registry (ECR)](https://aws.amazon.com/ecr/)                                    | no                       | n/a                       |
+| [Azure Registry](https://azure.microsoft.com/en-us/services/container-registry/)                          |                          |                           |
+| [bundle.bar](https://bundle.bar)                                                                          | no                       | n/a                       |
+| [Docker Hub](https://hub.docker.com)                                                                      | yes                      | yes (not with 2fa/tokens) |
+| [Docker Registry](https://docs.docker.com/registry/)                                                      | no                       | n/a                       |
+| [Dragonfly](https://github.com/dragonflyoss/Dragonfly)                                                    |                          |                           |
+| [Google Container Registry](https://cloud.google.com/container-registry/)                                 |                          |                           |
+| [Harbor](https://goharbor.io/)                                                                            | yes                      | yes (v2 only)             |
+| [IBM Cloud Container Registry](https://www.ibm.com/cloud/container-registry)                              |                          |                           |
+| [JFrog Artifactory](https://jfrog.com/artifactory/)                                                       |                          |                           |
+| [Kraken](https://github.com/uber/kraken)                                                                  |                          |                           |
+| [Nexus](https://www.sonatype.com/nexus-repository-oss/)                                                   |                          |                           |
+| [SuSE Portus](http://port.us.org/)                                                                        |                          | no (seems EOL?)           |
+| [Pulp](https://pulpproject.org/content-plugins/#container)                                                | no                       | n/a                       |
+| [Quay](https://github.com/quay/quay)                                                                      | yes                      | yes (with api token)      |
