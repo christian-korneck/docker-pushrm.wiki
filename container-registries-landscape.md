@@ -9,6 +9,7 @@ this is a wip list of container registries in the landscape
 | [Docker Hub](https://hub.docker.com)                                                                      | yes                      | yes (not with 2fa/tokens) |
 | [Docker Registry](https://docs.docker.com/registry/)                                                      | no                       | n/a                       |
 | [Dragonfly](https://github.com/dragonflyoss/Dragonfly)                                                    |                          |                           |
+| [Foreman+Katello](https://theforeman.org) / Red Hat Satellite 6 (pulp based)                              |                          |
 | [Google Container Registry](https://cloud.google.com/container-registry/)                                 |                          |                           |
 | [Harbor](https://goharbor.io/)                                                                            | yes                      | yes (v2 only)             |
 | [IBM Cloud Container Registry](https://www.ibm.com/cloud/container-registry)                              |                          |                           |
