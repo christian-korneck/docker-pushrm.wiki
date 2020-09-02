@@ -9,7 +9,7 @@ this is a wip list of container registries in the landscape
 | [Docker Registry](https://docs.docker.com/registry/)                                                                      | no                       | n/a                                        |
 | [Dragonfly](https://github.com/dragonflyoss/Dragonfly)                                                                    |                          |                                            |
 | [Foreman+Katello](https://theforeman.org) / Red Hat Satellite 6 (pulp based)                                              |                          |                                            |
-| [Github Container Registry (gcr.io)](https://docs.github.com/en/packages/getting-started-with-github-container-registry)  | yes?                     | no (candidate?)                            |
+| [Github Container Registry (gcr.io)](https://docs.github.com/en/packages/getting-started-with-github-container-registry)  | yes? not yet? *1         | no (candidate? need more infos)            |
 | [Github Packages (docker.pkg.github.com) ](https://docs.github.com/en/packages)                                           | yes                      | no (candidate, but EOL according to docs?) |
 | [Google Container Registry](https://cloud.google.com/container-registry/)                                                 |                          |                                            |
 | [Harbor](https://goharbor.io/)                                                                                            | yes                      | yes (v2 only)                              |
@@ -23,3 +23,5 @@ this is a wip list of container registries in the landscape
 | [Quay](https://github.com/quay/quay)                                                                                      | yes                      | yes (with api token)                       |
 | [SuSE Portus](http://port.us.org/)                                                                                        |                          | no (seems EOL?)                            |
 | [bundle.bar](https://bundle.bar)                                                                                          | no                       | n/a                                        |
+
+*1 the UI has a description section (showing a placeholder) but I couldn't find a way to set/update the description in the UI or API. Maybe this will become available later?
