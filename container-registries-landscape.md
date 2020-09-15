@@ -1,5 +1,7 @@
 this is a wip list of container registries in the landscape
 
+| name                                                                                                                                  | supports readme          | docker-pushrm supported
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------
 | [Alibaba Cloud Container Registry (ACR)](https://www.alibabacloud.com/zh/product/container-registry)                                  |                          |
 | [Amazon Elastic Container Registry (ECR)](https://aws.amazon.com/ecr/)                                                                | no                       | n/a
 | [Azure Registry](https://azure.microsoft.com/en-us/services/container-registry/)                                                      |                          |
@@ -24,5 +26,3 @@ this is a wip list of container registries in the landscape
 | [SysEleven Container Registry (SCR)](https://docs.syseleven.de/metakube/de/documentation/container-registry) (harbor2 based)          | yes                      | ? (probably not due to oidc limitation)
 
 *1 the UI has a description section (showing a placeholder) but I couldn't find a way to set/update the description in the UI or API. Maybe this will become available later?
-| name                                                                                                                                  | supports readme          | docker-pushrm supported
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------
