@@ -1,10 +1,9 @@
 this is a wip list of container registries in the landscape
 
-| name                                                                                                                                  | supports readme          | docker-pushrm supported
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------
 | [Alibaba Cloud Container Registry (ACR)](https://www.alibabacloud.com/zh/product/container-registry)                                  |                          |
 | [Amazon Elastic Container Registry (ECR)](https://aws.amazon.com/ecr/)                                                                | no                       | n/a
 | [Azure Registry](https://azure.microsoft.com/en-us/services/container-registry/)                                                      |                          |
+| [Bundle.bar](https://bundle.bar)                                                                                                      | no                       | n/a
 | [Docker Hub](https://hub.docker.com)                                                                                                  | yes                      | yes (not with 2fa/tokens)
 | [Docker Registry](https://docs.docker.com/registry/)                                                                                  | no                       | n/a
 | [Dragonfly](https://github.com/dragonflyoss/Dragonfly)                                                                                |                          |
@@ -23,6 +22,7 @@ this is a wip list of container registries in the landscape
 | [Quay](https://github.com/quay/quay)                                                                                                  | yes                      | yes (with api token)
 | [SuSE Portus](http://port.us.org/)                                                                                                    |                          | no (seems EOL?)
 | [SysEleven Container Registry (SCR)](https://docs.syseleven.de/metakube/de/documentation/container-registry) (harbor2 based)          | yes                      | ? (probably not due to oidc limitation)
-| [bundle.bar](https://bundle.bar)                                                                                                      | no                       | n/a
 
 *1 the UI has a description section (showing a placeholder) but I couldn't find a way to set/update the description in the UI or API. Maybe this will become available later?
+| name                                                                                                                                  | supports readme          | docker-pushrm supported
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------
