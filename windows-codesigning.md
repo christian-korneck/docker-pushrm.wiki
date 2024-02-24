@@ -4,6 +4,6 @@
 
 ```
 set path=%path%;C:\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64
-signtool.exe sign /n "Open Source Developer, Christian Korneck" /t http://time.certum.pl docker-pushrm_windows_386.exe
-signtool.exe sign /n "Open Source Developer, Christian Korneck" /t http://time.certum.pl docker-pushrm_windows_amd64.exe
+signtool.exe sign /n "Open Source Developer, Christian Korneck" /t http://time.certum.pl /a docker-pushrm_windows_386.exe
+signtool.exe sign /n "Open Source Developer, Christian Korneck" /t http://time.certum.pl /a docker-pushrm_windows_amd64.exe
 ```
